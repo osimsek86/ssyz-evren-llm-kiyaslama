@@ -1,6 +1,6 @@
 # EVREN LLM Benchmark: 1.727 Görevlik (2.270 Çağrılık) Açık Kaynak Kıyaslama
 
-[![CI](https://github.com/osimsek86/evren-llm-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/osimsek86/evren-llm-benchmark/actions/workflows/ci.yml)
+[![CI](https://github.com/osimsek86/evren-llm-kiyaslama/actions/workflows/ci.yml/badge.svg)](https://github.com/osimsek86/evren-llm-kiyaslama/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](pyproject.toml)
 
@@ -64,7 +64,7 @@
 ## Repo Mimarisi
 
 ```text
-evren-llm-benchmark/
+evren-llm-kiyaslama/
 ├── README.md                         # Teknik özet, grafikler ve hızlı başlangıç
 ├── METHODOLOGY.md                    # Sabit parametreler, SSE, extractor, OCR ve prefix-cache protokolü
 ├── data/
@@ -97,8 +97,8 @@ evren-llm-benchmark/
 
 ### 1. Kurulum ve Çevrimdışı Doğrulama Testleri
 ```bash
-git clone https://github.com/osimsek86/evren-llm-benchmark.git
-cd evren-llm-benchmark
+git clone https://github.com/osimsek86/evren-llm-kiyaslama.git
+cd evren-llm-kiyaslama
 python -m pip install -r requirements.txt
 python -m pip install -e . --no-deps
 python -m pytest -v
@@ -148,7 +148,7 @@ Bu açık kaynak kod deposu, 4 platforma yayılan **EVREN LLM Kıyaslama** çal�
 
 - **EVREN Forum — Kıyaslama Bulguları (`benchmarks`):** [31B'lik Model, 763B'lik Devleri Nasıl Geçti? (1.727 Görev / 2.270 Çağrı)](https://evren.ssyz.org.tr/forum/t/01a21c3d-5a01-7bf3-aacd-37b8cb1a3ebb)
 - **EVREN Forum — Pratik Kullanım Rehberi (`guides`):** [EVREN LLM Karar Haritası ve 5 Altın İş Akışı Rehberi](https://evren.ssyz.org.tr/forum/t/01a21c3d-5ae5-7be2-8a4f-330b7ec887d9)
-- **GitHub Kod & Metodoloji Deposu (MIT):** [osimsek86/evren-llm-benchmark](https://github.com/osimsek86/evren-llm-benchmark)
+- **GitHub Kod & Metodoloji Deposu (MIT):** [osimsek86/evren-llm-kiyaslama](https://github.com/osimsek86/evren-llm-kiyaslama)
 
 ---
 
